@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="125" viewBox="0 0 180 125">
+  <defs>
+    <linearGradient id="steel" x2=".84" y2=".32" gradientUnits="objectBoundingBox">
+      <stop stop-color="#282f2d"/><stop offset=".24" stop-color="#566158"/><stop offset=".58" stop-color="#7b8070"/><stop offset=".82" stop-color="#515b50"/><stop offset="1" stop-color="#353e38"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".15" y1="1" x2=".8" y2=".06">
+      <stop stop-color="#172a31"/><stop offset=".43" stop-color="#384c53"/><stop offset=".75" stop-color="#74868a"/><stop offset="1" stop-color="#d8bda3"/>
+    </linearGradient>
+    <linearGradient id="ring" x2="0" y2="1">
+      <stop stop-color="#989781"/><stop offset=".19" stop-color="#59645a"/><stop offset=".6" stop-color="#444d46"/><stop offset="1" stop-color="#232b2a"/>
+    </linearGradient>
+  </defs>
+  <!-- Fixed armored footing, bearing race and the skirt bolted to the emplacement. -->
+  <path d="M9 110 L25 97 Q90 89 155 97 L171 110 171 119 Q90 125 9 119Z" fill="url(#steel)" stroke="#202827" stroke-width="2"/>
+  <path d="M11 110 Q90 119 169 110 M25 99 L34 111 M155 99 L146 111" fill="none" stroke="#8b8b74" stroke-width="1.5"/>
+  <path d="M25 90 Q90 100 155 90 L155 103 Q90 117 25 103Z" fill="#222b28" stroke="#373e36" stroke-width="2"/>
+  <path d="M27 100 Q90 112 153 100" fill="none" stroke="#8e8c72" stroke-width="2" stroke-dasharray="3 4"/>
+  <path d="M33 80 Q89 97 147 80 L149 94 Q90 110 31 94Z" fill="url(#ring)" stroke="#313934" stroke-width="2"/>
+  <path d="M34 84 Q90 101 146 84" fill="none" stroke="#bdaf91" stroke-width="1.5"/>
+  <g fill="#c0b79c" stroke="#343b34" stroke-width="1">
+    <circle cx="39" cy="90" r="1.8"/><circle cx="56" cy="94" r="1.8"/><circle cx="79" cy="97" r="1.8"/><circle cx="103" cy="97" r="1.8"/><circle cx="125" cy="94" r="1.8"/><circle cx="141" cy="90" r="1.8"/>
+    <circle cx="18" cy="115" r="2"/><circle cx="44" cy="118" r="2"/><circle cx="136" cy="118" r="2"/><circle cx="162" cy="115" r="2"/>
+  </g>
+  <path d="M68 110 L111 110 114 119 65 119Z" fill="#404840" stroke="#282e29"/>
+  <g stroke="#222b28" stroke-width="1.6"><path d="M72 113 H106 M71 116 H107"/></g>
+</svg>

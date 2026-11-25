@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource path="res://scripts/main.gd" type="Script" id="1_main"]
+[ext_resource path="res://scripts/valley/valley.gd" type="Script" id="2_valley"]
+[ext_resource path="res://scripts/dorsal_turret.gd" type="Script" id="3_turret"]
+
+[sub_resource type="ViewportTexture" id="ValleyTexture"]
+viewport_path = NodePath("ValleyView")
+
+[node name="SkyTurret" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="ValleyView" type="SubViewport" parent="."]
+own_world_3d = true
+size = Vector2i(1280, 720)
+gui_disable_input = true
+
+[node name="Landscape" type="Node3D" parent="ValleyView"]
+script = ExtResource("2_valley")
+
+[node name="Valley" type="TextureRect" parent="."]
+z_index = -1
+texture = SubResource("ValleyTexture")
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 1288.0
+offset_bottom = 728.0
+mouse_filter = 2
+
+[node name="TurretView" type="SubViewport" parent="."]
+size = Vector2i(256, 240)
+transparent_bg = true
+render_target_update_mode = 4
+script = ExtResource("3_turret")
+

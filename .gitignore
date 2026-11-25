@@ -1,0 +1,14 @@
+# Godot 4+ caches & temp files
+.godot/
+*.tmp
+.qa_temp/
+
+# Export builds & archives
+build/
+*.zip
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

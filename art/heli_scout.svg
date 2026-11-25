@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="90" viewBox="-104 -48 176 90">
+  <defs>
+    <linearGradient id="paint" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#c4cbaa"/><stop offset=".26" stop-color="#8b9d88"/><stop offset=".68" stop-color="#65796d"/><stop offset="1" stop-color="#323c39"/></linearGradient>
+    <linearGradient id="glass" x2=".45" y2="1"><stop stop-color="#c2d6cc"/><stop offset=".28" stop-color="#73959e"/><stop offset=".75" stop-color="#365663"/><stop offset="1" stop-color="#233a45"/></linearGradient>
+    <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#a7a69a"/><stop offset=".45" stop-color="#65716e"/><stop offset="1" stop-color="#2e3939"/></linearGradient>
+  </defs>
+  <!-- Light observation bubble with exposed triangulated tail boom -->
+  <g fill="none" stroke-linejoin="round">
+    <path d="M-15 5 L-75 -11 -16 -5 M-75 -11 l-4 -12" stroke="#344340" stroke-width="3"/>
+    <path d="M-68 -10 l9 4 3 -3 8 6 5 -4 7 7 6 -4 7 8" stroke="#829183" stroke-width="1.8"/>
+    <path d="M-17 8 l-6 10 M13 9 l4 10 M-31 20 H22 Q28 20 31 16" stroke="#394744" stroke-width="2.5"/>
+  </g>
+  <path d="M-24 -10 Q-18 -16 -8 -13 L2 -9 7 6 -6 10 -24 4Z" fill="url(#metal)" stroke="#394540" stroke-width="1.8"/>
+  <path d="M-21 -8 h9 m-10 3 h10 m-10 3 h10" stroke="#38413e" stroke-width="1.5"/>
+  <path d="M-7 -13 Q5 -24 19 -15 Q32 -8 33 2 Q34 10 19 12 L-6 10 Q-15 1 -7 -13Z" fill="url(#glass)" stroke="#354643" stroke-width="2"/>
+  <path d="M-9 1 Q7 7 33 1 Q33 14 11 13 L-6 10Z" fill="url(#paint)" stroke="#4a5850"/>
+  <path d="M3 -17 Q10 -10 11 5 M-8 -5 Q9 -2 29 -4" fill="none" stroke="#52665f" stroke-width="1.8"/>
+  <path d="M12 -16 Q21 -14 25 -8 L20 -10Z" fill="#e0d6bd"/>
+  <path d="M-11 -22 v11" stroke="#394540" stroke-width="3"/>
+  <path d="M-28 -7 l8 2" stroke="#d4b270" stroke-width="2.5"/>
+</svg>

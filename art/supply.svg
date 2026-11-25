@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="23" viewBox="0 0 26 23">
+  <path d="M2 5 L9 1 24 3 24 17 18 22 2 19Z" fill="#80542e" stroke="#3e3930" stroke-width="1.5"/>
+  <path d="M3 5 L10 2 23 4 17 8Z" fill="#d9b07a"/><path d="M3 6 L17 9 17 20 3 18Z" fill="#ba8651"/>
+  <path d="M5 10 l10 2 m-10 2 10 2 M19 11 l4 -3 m-4 8 4 -3" stroke="#825c38" fill="none"/>
+  <path d="M5 5 l7 -3 2 .2 -7 4 v13 l-2 -.5Z M13 7 l7 -4 2 .3 -7 4 v13 l-2 -.5Z" fill="#424e48"/>
+  <path d="M7.5 10.2 l7.2 1.6 v6.5 l-7.2 -1.6Z" fill="#254f50" stroke="#91eee5" stroke-width=".8"/>
+  <!-- Bright cooling/snowflake mark: the crate contains the overheat lock perk. -->
+  <path d="M11.1 11.9 v4.5 M8.9 13.4 l4.4 1 M9.3 15.6 l3.7 -2.4 M10.2 12.2 l.9 .8 .9 -.4 M10.2 16 l.9 -.5 .9 .9" fill="none" stroke="#b8fff5" stroke-width=".85" stroke-linecap="round"/>
+</svg>
