@@ -1,28 +1,47 @@
 # Sky Turret: Rotorfall
 
-Играбельный Godot 4.6-прототип по мотивам `Sabotage / Paratrooper`, но только с вертолётами и с псевдо-3D глубиной.
+![Sky Turret: Rotorfall — Gameplay](./screenshots/gameplay.gif)
 
-## Управление
+A pseudo-3D helicopter defense arcade game built in **Godot 4.6**, inspired by the classic *Sabotage* (1981) and *Paratrooper* (1982).
 
-- Мышь — наведение спаренной турели.
-- ЛКМ или `Пробел` — огонь.
-- `Esc` или `P` — пауза (на паузе: `R` — заново, `Q` — выход).
-- `M` — выключить/включить звук, `-` / `+` — громкость.
-- `R` — начать заново после поражения.
-- `Esc` на титульном экране или после поражения — выход.
+**[Download Windows Portable (v1.0.0)](https://github.com/Luisanna20/sky-turret-rotorfall/releases/latest)** — no Godot installation required.
 
-## Правила прототипа
+## Highlights
 
-- Обычный транспорт высаживает одного бойца, «Чинук» — двоих. Ударный вертолёт ведёт ракетный огонь.
-- Разведчик сбрасывает ящик на грузовом парашюте: с бирюзовым знаком охлаждения или (при повреждённой броне, с шансом 25%) ремонтный ящик.
-- Попадание по ящику обнуляет нагрев и на 5 секунд блокирует перегрев пулемётов. Неподбитый ящик после посадки исчезает без бонуса.
-- Попадание в купол парашюта роняет бойца; попадание в тело убивает его сразу.
-- Высадившиеся бойцы подходят к турели по передней линии земли. Четверо с одной стороны захватывают установку.
-- Турель не может обстреливать переднюю линию напрямую: наземный десант уничтожают падающие тела и обломки.
-- Сбитые вертолёты падают и уничтожают бойцов в радиусе взрыва.
-- Сбитый вертолёт не повреждает турель: бронекольцо отбрасывает обломки. Броню снимают только неперехваченные ракеты.
-- С третьей волны появляются ударные вертолёты с ракетами.
-- У спаренных пулемётов есть перегрев. После красной зоны установка ненадолго заклинивает.
+- **Trilingual UI:** full support for **English**, **Українська**, and **Русский** (switchable right on the title screen).
+- **Four Helicopter Classes:**
+  - **Transport** — drops a single paratrooper.
+  - **Heavy ("Chinook")** — deploys two paratroopers per pass.
+  - **Scout** — drops a supply crate on a cargo parachute: shoot it for a 5-second zero-heat overdrive, or a repair crate (25% chance when armor is damaged). Unshot crates vanish on landing.
+  - **Gunship** — arrives from Wave 3 onward and fires guided rockets that must be intercepted mid-air.
+- **Classic Sabotage / Paratrooper Rules:**
+  - Shoot a parachute canopy to drop the trooper, or hit the trooper directly.
+  - Landed troopers advance along the foreground line toward the turret; four on either flank overrun the emplacement.
+  - The turret cannot depress to fire along the ground line directly — clear landed infantry using falling troopers and crashing helicopter wreckage.
+  - The armored ring deflects falling helicopter debris; only unintercepted rockets damage turret armor.
+- **Twin-Barrel Heat Management:** sustained fire heats the twin machine guns; pushing past the red zone briefly jams the breech.
+- **Tactical Soundscape:** distinct rotor loops per helicopter class, radio flank warnings, missile alerts, and live volume/mute controls.
 
-Графика создаётся внутри проекта. Вертолётные петли и звук пулемёта подготовлены из предоставленных пользователем записей; сведения об источниках сохранены в `audio/CREDITS.md`.
+## Controls
 
+- **Aim:** Mouse
+- **Fire:** `LMB` or `Space`
+- **Pause:** `Esc` or `P` (while paused: `R` restart, `Q` quit)
+- **Audio:** `M` mute/unmute, `-` / `+` adjust volume
+- **Restart after game over:** `R`
+- **Quit from title or game over screen:** `Esc`
+
+## Running from Source
+
+Open `project.godot` in **Godot 4.6+** and run `main.tscn`.
+
+## Credits & AI Disclosure
+
+- **Idea & direction:** Katarina.
+- **Core development, code & asset generation:** Miriel (ChatGPT) — built with **GPT-5.6 Thinking** and **GPT-6.0 Astra**.
+- **Technical consulting, QA & release polish:** Yana (**Gemini Neon**).
+- **Audio sources:** see [`audio/CREDITS.md`](./audio/CREDITS.md).
+
+## License
+
+MIT — see [`LICENSE`](./LICENSE).

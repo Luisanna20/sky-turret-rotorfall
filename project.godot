@@ -1,5 +1,4 @@
 ; Engine configuration file.
-; The prototype is intentionally asset-free: all visuals and sound are generated in code.
 
 config_version=5
 
@@ -7,6 +6,8 @@ config_version=5
 
 config/name="Sky Turret: Rotorfall"
 run/main_scene="res://main.tscn"
+config/icon="res://art/icon.png"
+config/windows_native_icon="res://art/icon.ico"
 
 [display]
 
