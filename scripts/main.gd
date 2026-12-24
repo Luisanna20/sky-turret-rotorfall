@@ -433,7 +433,7 @@ func _process(delta: float) -> void:
 		finale.advance(self, delta)
 		queue_redraw()
 		return
-	_update_aim()
+	_update_aim(delta)
 	_update_particles(delta)
 	machinegun_hold = maxf(0.0, machinegun_hold - delta)
 	if machinegun_hold <= 0.0 and machinegun_player.playing:
@@ -510,7 +510,7 @@ func _update_rotor_audio(delta: float) -> void:
 	for kind in rotor_players:
 		var target_db := -80.0
 		for h in helicopters:
-			if h.kind != kind or h.dying:
+			if game_over or h.kind != kind or h.dying:
 				continue
 			var edge_loss: float = clampf(absf(h.pos.x - VIEW.x * 0.5) / (VIEW.x * 0.5), 0.0, 1.0) * 8.0
 			var depth_gain: float = remap(h.scale, 0.62, 1.05, 0.0, 7.0)
@@ -519,7 +519,7 @@ func _update_rotor_audio(delta: float) -> void:
 		player.volume_db = move_toward(player.volume_db, target_db, delta * 40.0)
 
 
-func _update_aim() -> void:
+func _update_aim(delta: float) -> void:
 	var previous_aim := aim_dir
 	var target := aim_point
 	target.y = minf(target.y, TURRET_PIVOT.y - 55.0)
@@ -527,8 +527,9 @@ func _update_aim() -> void:
 	if desired.y > -0.08:
 		desired.y = -0.08
 		desired = desired.normalized()
-	aim_dir = aim_dir.slerp(desired, 0.22)
-	if playing and not game_over and not capture_mode and absf(previous_aim.angle_to(aim_dir)) > 0.0008:
+	# 22% per frame at 60 FPS, scaled so the turret turns equally fast on any display.
+	aim_dir = aim_dir.slerp(desired, 1.0 - pow(0.78, delta * 60.0))
+	if playing and not game_over and not capture_mode and absf(previous_aim.angle_to(aim_dir)) > 0.048 * delta:
 		turret_move_hold = 0.12
 		if not turret_move_player.playing:
 			turret_move_player.play()
@@ -1009,6 +1010,8 @@ func _finish_defense(reason: String) -> void:
 	message_timer = 999.0
 	radio_player.stop()
 	radio_queue.clear()
+	# Rockets freeze in place on the result screen, so their loop must end here.
+	rocket_flight_player.stop()
 	_save_records()
 	_sync_cursor_visibility()
 
