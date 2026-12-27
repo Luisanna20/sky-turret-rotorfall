@@ -4,7 +4,7 @@
 
 A pseudo-3D helicopter defense arcade game built in **Godot 4.6**, inspired by the classic *Sabotage* (1981) and *Paratrooper* (1982).
 
-**[Download Windows Portable (v1.0.1)](https://github.com/Luisanna20/sky-turret-rotorfall/releases/latest)** — no Godot installation required.
+**[Download Windows Portable (v1.0.2)](https://github.com/Luisanna20/sky-turret-rotorfall/releases/latest)** — no Godot installation required.
 
 ## Highlights
 

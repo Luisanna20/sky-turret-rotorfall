@@ -130,8 +130,8 @@ func _ready() -> void:
 	font = ThemeDB.fallback_font
 	var settings := ConfigFile.new()
 	settings.load(settings_path)
-	var language: String = str(settings.get_value("interface", "language", "ru"))
-	TranslationServer.set_locale(language if language in LANGUAGES else "ru")
+	var language: String = str(settings.get_value("interface", "language", ""))
+	TranslationServer.set_locale(language if language in LANGUAGES else _default_language())
 	master_volume = clampf(float(settings.get_value("audio", "volume", 1.0)), 0.0, 1.0)
 	sound_muted = bool(settings.get_value("audio", "muted", false))
 	_apply_audio_settings()
@@ -255,6 +255,11 @@ func _spawn_showcase() -> void:
 	for x in [470.0, 810.0]:
 		troopers.append(_make_landed_trooper(x))
 	aim_point = Vector2(900.0, 185.0)
+
+
+# On the first launch the game follows the system language, or English if there is no translation.
+static func _default_language(system_language := OS.get_locale_language()) -> String:
+	return system_language if system_language in LANGUAGES else "en"
 
 
 func _select_language(index: int) -> void:
